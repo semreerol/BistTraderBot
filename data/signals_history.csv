@@ -613,9 +613,9 @@ date,symbol,name,sector,signal,score,entry_price,price_after_3d,return_after_3d,
 2026-10-21,YKBNK.IS,Yapı Kredi,Banka,İzle,69,36.44,35.34,-3.02,34.48,-5.38,35.98,-1.26,36.16,-0.77,7.35,-8.84,closed
 2026-10-26,YKBNK.IS,Yapı Kredi,Banka,İzle,70,35.84,34.48,-3.79,35.64,-0.56,38.74,8.09,34.04,-5.02,9.15,-5.52,closed
 2026-11-04,GARAN.IS,Garanti BBVA,Banka,İzle,67,137.9,153.1,11.02,154.3,11.89,145.7,5.66,139.5,1.16,14.0,-2.83,closed
-2026-11-05,THYAO.IS,Türk Hava Yolları,Ulaştırma,İzle,67,297.0,310.0,4.38,319.0,7.41,328.25,10.52,,,,,open
-2026-11-05,GARAN.IS,Garanti BBVA,Banka,İzle,70,141.5,153.1,8.2,152.6,7.84,146.4,3.46,,,,,open
-2026-11-06,GARAN.IS,Garanti BBVA,Banka,İzle,75,143.7,153.1,6.54,150.2,4.52,144.2,0.35,,,,,open
+2026-11-05,THYAO.IS,Türk Hava Yolları,Ulaştırma,İzle,67,297.0,310.0,4.38,319.0,7.41,328.25,10.52,310.5,4.55,12.29,-3.03,closed
+2026-11-05,GARAN.IS,Garanti BBVA,Banka,İzle,70,141.5,153.1,8.2,152.6,7.84,146.4,3.46,137.1,-3.11,11.1,-5.3,closed
+2026-11-06,GARAN.IS,Garanti BBVA,Banka,İzle,75,143.7,153.1,6.54,150.2,4.52,144.2,0.35,137.1,-4.59,9.39,-6.75,closed
 2026-11-09,THYAO.IS,Türk Hava Yolları,Ulaştırma,İzle,77,310.0,319.0,2.9,323.5,4.35,321.0,3.55,,,,,open
 2026-11-09,KCHOL.IS,Koç Holding,Holding,İzle,72,212.4,208.2,-1.98,205.5,-3.25,190.9,-10.12,,,,,open
 2026-11-09,SAHOL.IS,Sabancı Holding,Holding,İzle,77,88.4,84.5,-4.41,84.7,-4.19,78.2,-11.54,,,,,open
@@ -684,12 +684,12 @@ date,symbol,name,sector,signal,score,entry_price,price_after_3d,return_after_3d,
 2026-11-18,YKBNK.IS,Yapı Kredi,Banka,İzle,69,37.36,36.8,-1.5,34.04,-8.89,32.74,-12.37,,,,,open
 2026-11-18,PGSUS.IS,Pegasus,Ulaştırma,İzle,78,158.8,152.4,-4.03,151.0,-4.91,151.2,-4.79,,,,,open
 2026-11-20,PGSUS.IS,Pegasus,Ulaştırma,İzle,70,156.6,152.4,-2.68,152.6,-2.55,150.1,-4.15,,,,,open
-2026-11-23,GARAN.IS,Garanti BBVA,Banka,İzle,70,145.7,140.1,-3.84,140.2,-3.77,,,,,,,open
-2026-11-23,YKBNK.IS,Yapı Kredi,Banka,İzle,65,36.8,33.52,-8.91,32.74,-11.03,,,,,,,open
+2026-11-23,GARAN.IS,Garanti BBVA,Banka,İzle,70,145.7,140.1,-3.84,140.2,-3.77,137.1,-5.9,,,,,open
+2026-11-23,YKBNK.IS,Yapı Kredi,Banka,İzle,65,36.8,33.52,-8.91,32.74,-11.03,30.9,-16.03,,,,,open
 2026-11-24,PGSUS.IS,Pegasus,Ulaştırma,İzle,70,156.6,152.6,-2.55,152.6,-2.55,,,,,,,open
 2026-11-24,GARAN.IS,Garanti BBVA,Banka,İzle,70,143.3,138.1,-3.63,138.1,-3.63,,,,,,,open
 2026-11-24,YKBNK.IS,Yapı Kredi,Banka,İzle,65,36.8,32.92,-10.54,32.92,-10.54,,,,,,,open
 2026-11-25,GARAN.IS,Garanti BBVA,Banka,İzle,70,143.3,140.2,-2.16,140.2,-2.16,,,,,,,open
-2026-12-02,THYAO.IS,Türk Hava Yolları,Ulaştırma,İzle,69,318.25,,,,,,,,,,,open
-2026-12-03,THYAO.IS,Türk Hava Yolları,Ulaştırma,İzle,69,319.0,,,,,,,,,,,open
-2026-12-04,THYAO.IS,Türk Hava Yolları,Ulaştırma,İzle,69,317.25,,,,,,,,,,,open
+2026-12-02,THYAO.IS,Türk Hava Yolları,Ulaştırma,İzle,69,318.25,310.5,-2.44,,,,,,,,,open
+2026-12-03,THYAO.IS,Türk Hava Yolları,Ulaştırma,İzle,69,319.0,310.5,-2.66,,,,,,,,,open
+2026-12-04,THYAO.IS,Türk Hava Yolları,Ulaştırma,İzle,69,317.25,310.5,-2.13,,,,,,,,,open
