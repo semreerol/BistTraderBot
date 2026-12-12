@@ -643,14 +643,14 @@ date,symbol,name,sector,signal,score,entry_price,price_after_3d,return_after_3d,
 2026-11-11,PGSUS.IS,Pegasus,Ulaştırma,İzle,65,155.2,157.5,1.48,155.0,-0.13,151.0,-2.71,151.2,-2.58,6.44,-7.22,closed
 2026-11-11,KCHOL.IS,Koç Holding,Holding,İzle,72,206.0,205.5,-0.24,195.4,-5.15,182.6,-11.36,180.6,-12.33,2.14,-12.62,closed
 2026-11-11,SAHOL.IS,Sabancı Holding,Holding,İzle,66,87.3,84.7,-2.98,80.6,-7.67,74.1,-15.12,72.75,-16.67,-0.06,-16.95,closed
-2026-11-12,THYAO.IS,Türk Hava Yolları,Ulaştırma,İzle,73,319.0,323.5,1.41,328.25,2.9,309.75,-2.9,,,,,open
-2026-11-12,KCHOL.IS,Koç Holding,Holding,İzle,72,208.2,205.5,-1.3,193.7,-6.96,186.0,-10.66,,,,,open
-2026-11-12,GARAN.IS,Garanti BBVA,Banka,İzle,73,152.6,150.1,-1.64,146.4,-4.06,140.1,-8.19,,,,,open
-2026-11-12,AKBNK.IS,Akbank,Banka,İzle,66,70.1,69.9,-0.29,66.85,-4.64,60.65,-13.48,,,,,open
-2026-11-12,YKBNK.IS,Yapı Kredi,Banka,İzle,74,37.9,37.48,-1.11,36.76,-3.01,33.52,-11.56,,,,,open
-2026-11-12,ISCTR.IS,İş Bankası C,Banka,İzle,74,13.63,13.34,-2.13,12.74,-6.53,11.81,-13.35,,,,,open
-2026-11-12,PGSUS.IS,Pegasus,Ulaştırma,İzle,70,158.2,157.5,-0.44,156.6,-1.01,151.4,-4.3,,,,,open
-2026-11-12,FROTO.IS,Ford Otosan,Otomotiv,İzle,66,73.35,73.0,-0.48,71.7,-2.25,65.8,-10.29,,,,,open
+2026-11-12,THYAO.IS,Türk Hava Yolları,Ulaştırma,İzle,73,319.0,323.5,1.41,328.25,2.9,309.75,-2.9,314.0,-1.57,4.55,-4.86,closed
+2026-11-12,KCHOL.IS,Koç Holding,Holding,İzle,72,208.2,205.5,-1.3,193.7,-6.96,186.0,-10.66,183.2,-12.01,1.06,-13.45,closed
+2026-11-12,GARAN.IS,Garanti BBVA,Banka,İzle,73,152.6,150.1,-1.64,146.4,-4.06,140.1,-8.19,137.3,-10.03,0.92,-12.39,closed
+2026-11-12,AKBNK.IS,Akbank,Banka,İzle,66,70.1,69.9,-0.29,66.85,-4.64,60.65,-13.48,56.25,-19.76,0.93,-21.33,closed
+2026-11-12,YKBNK.IS,Yapı Kredi,Banka,İzle,74,37.9,37.48,-1.11,36.76,-3.01,33.52,-11.56,31.5,-16.89,0.9,-19.53,closed
+2026-11-12,ISCTR.IS,İş Bankası C,Banka,İzle,74,13.63,13.34,-2.13,12.74,-6.53,11.81,-13.35,11.24,-17.53,0.59,-18.86,closed
+2026-11-12,PGSUS.IS,Pegasus,Ulaştırma,İzle,70,158.2,157.5,-0.44,156.6,-1.01,151.4,-4.3,149.4,-5.56,4.42,-8.98,closed
+2026-11-12,FROTO.IS,Ford Otosan,Otomotiv,İzle,66,73.35,73.0,-0.48,71.7,-2.25,65.8,-10.29,62.5,-14.79,-2.38,-15.88,closed
 2026-11-13,THYAO.IS,Türk Hava Yolları,Ulaştırma,İzle,67,320.0,323.5,1.09,329.0,2.81,314.0,-1.88,,,,,open
 2026-11-13,BIMAS.IS,Bim,Perakende,İzle,66,395.25,394.5,-0.19,374.25,-5.31,370.75,-6.2,,,,,open
 2026-11-13,KCHOL.IS,Koç Holding,Holding,İzle,67,207.4,205.5,-0.92,187.2,-9.74,189.4,-8.68,,,,,open
@@ -694,3 +694,4 @@ date,symbol,name,sector,signal,score,entry_price,price_after_3d,return_after_3d,
 2026-12-03,THYAO.IS,Türk Hava Yolları,Ulaştırma,İzle,69,319.0,310.5,-2.66,309.75,-2.9,,,,,,,open
 2026-12-04,THYAO.IS,Türk Hava Yolları,Ulaştırma,İzle,69,317.25,310.5,-2.13,319.25,0.63,,,,,,,open
 2026-12-08,THYAO.IS,Türk Hava Yolları,Ulaştırma,İzle,69,317.25,319.25,0.63,,,,,,,,,open
+2026-12-12,TOASO.IS,Tofaş,Otomotiv,İzle,67,276.0,,,,,,,,,,,open
