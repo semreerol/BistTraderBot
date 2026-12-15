@@ -694,7 +694,7 @@ date,symbol,name,sector,signal,score,entry_price,price_after_3d,return_after_3d,
 2026-12-03,THYAO.IS,Türk Hava Yolları,Ulaştırma,İzle,69,319.0,310.5,-2.66,309.75,-2.9,,,,,,,open
 2026-12-04,THYAO.IS,Türk Hava Yolları,Ulaştırma,İzle,69,317.25,310.5,-2.13,319.25,0.63,,,,,,,open
 2026-12-08,THYAO.IS,Türk Hava Yolları,Ulaştırma,İzle,69,317.25,319.25,0.63,334.0,5.28,,,,,,,open
-2026-12-12,TOASO.IS,Tofaş,Otomotiv,İzle,67,276.0,,,,,,,,,,,open
+2026-12-12,TOASO.IS,Tofaş,Otomotiv,İzle,67,276.0,279.5,1.27,,,,,,,,,open
 2026-12-15,THYAO.IS,Türk Hava Yolları,Ulaştırma,Güçlü İzle,80,334.0,,,,,,,,,,,open
 2026-12-15,PGSUS.IS,Pegasus,Ulaştırma,İzle,75,158.9,,,,,,,,,,,open
 2026-12-15,TOASO.IS,Tofaş,Otomotiv,İzle,75,272.25,,,,,,,,,,,open
