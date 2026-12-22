@@ -693,11 +693,11 @@ date,symbol,name,sector,signal,score,entry_price,price_after_3d,return_after_3d,
 2026-12-02,THYAO.IS,Türk Hava Yolları,Ulaştırma,İzle,69,318.25,310.5,-2.44,310.5,-2.44,332.75,4.56,,,,,open
 2026-12-03,THYAO.IS,Türk Hava Yolları,Ulaştırma,İzle,69,319.0,310.5,-2.66,309.75,-2.9,328.5,2.98,,,,,open
 2026-12-04,THYAO.IS,Türk Hava Yolları,Ulaştırma,İzle,69,317.25,310.5,-2.13,319.25,0.63,337.25,6.3,,,,,open
-2026-12-08,THYAO.IS,Türk Hava Yolları,Ulaştırma,İzle,69,317.25,319.25,0.63,334.0,5.28,,,,,,,open
+2026-12-08,THYAO.IS,Türk Hava Yolları,Ulaştırma,İzle,69,317.25,319.25,0.63,334.0,5.28,333.0,4.96,,,,,open
 2026-12-12,TOASO.IS,Tofaş,Otomotiv,İzle,67,276.0,279.5,1.27,292.0,5.8,,,,,,,open
-2026-12-15,THYAO.IS,Türk Hava Yolları,Ulaştırma,Güçlü İzle,80,334.0,337.25,0.97,,,,,,,,,open
-2026-12-15,PGSUS.IS,Pegasus,Ulaştırma,İzle,75,158.9,168.2,5.85,,,,,,,,,open
-2026-12-15,TOASO.IS,Tofaş,Otomotiv,İzle,75,272.25,289.75,6.43,,,,,,,,,open
+2026-12-15,THYAO.IS,Türk Hava Yolları,Ulaştırma,Güçlü İzle,80,334.0,337.25,0.97,333.0,-0.3,,,,,,,open
+2026-12-15,PGSUS.IS,Pegasus,Ulaştırma,İzle,75,158.9,168.2,5.85,165.7,4.28,,,,,,,open
+2026-12-15,TOASO.IS,Tofaş,Otomotiv,İzle,75,272.25,289.75,6.43,290.25,6.61,,,,,,,open
 2026-12-16,THYAO.IS,Türk Hava Yolları,Ulaştırma,İzle,75,332.75,339.5,2.03,,,,,,,,,open
 2026-12-16,PGSUS.IS,Pegasus,Ulaştırma,İzle,65,159.2,171.3,7.6,,,,,,,,,open
 2026-12-16,TOASO.IS,Tofaş,Otomotiv,İzle,70,269.25,292.0,8.45,,,,,,,,,open
