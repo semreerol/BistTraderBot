@@ -695,9 +695,9 @@ date,symbol,name,sector,signal,score,entry_price,price_after_3d,return_after_3d,
 2026-12-04,THYAO.IS,Türk Hava Yolları,Ulaştırma,İzle,69,317.25,310.5,-2.13,319.25,0.63,337.25,6.3,,,,,open
 2026-12-08,THYAO.IS,Türk Hava Yolları,Ulaştırma,İzle,69,317.25,319.25,0.63,334.0,5.28,333.0,4.96,,,,,open
 2026-12-12,TOASO.IS,Tofaş,Otomotiv,İzle,67,276.0,279.5,1.27,292.0,5.8,287.0,3.99,,,,,open
-2026-12-15,THYAO.IS,Türk Hava Yolları,Ulaştırma,Güçlü İzle,80,334.0,337.25,0.97,333.0,-0.3,,,,,,,open
-2026-12-15,PGSUS.IS,Pegasus,Ulaştırma,İzle,75,158.9,168.2,5.85,165.7,4.28,,,,,,,open
-2026-12-15,TOASO.IS,Tofaş,Otomotiv,İzle,75,272.25,289.75,6.43,290.25,6.61,,,,,,,open
+2026-12-15,THYAO.IS,Türk Hava Yolları,Ulaştırma,Güçlü İzle,80,334.0,337.25,0.97,333.0,-0.3,337.25,0.97,,,,,open
+2026-12-15,PGSUS.IS,Pegasus,Ulaştırma,İzle,75,158.9,168.2,5.85,165.7,4.28,164.0,3.21,,,,,open
+2026-12-15,TOASO.IS,Tofaş,Otomotiv,İzle,75,272.25,289.75,6.43,290.25,6.61,286.5,5.23,,,,,open
 2026-12-16,THYAO.IS,Türk Hava Yolları,Ulaştırma,İzle,75,332.75,339.5,2.03,339.5,2.03,,,,,,,open
 2026-12-16,PGSUS.IS,Pegasus,Ulaştırma,İzle,65,159.2,171.3,7.6,167.7,5.34,,,,,,,open
 2026-12-16,TOASO.IS,Tofaş,Otomotiv,İzle,70,269.25,292.0,8.45,292.25,8.54,,,,,,,open
@@ -714,7 +714,7 @@ date,symbol,name,sector,signal,score,entry_price,price_after_3d,return_after_3d,
 2026-12-21,TUPRS.IS,Tüpraş,Enerji,İzle,66,351.0,348.0,-0.85,351.0,0.0,,,,,,,open
 2026-12-21,PGSUS.IS,Pegasus,Ulaştırma,İzle,73,171.3,165.0,-3.68,162.5,-5.14,,,,,,,open
 2026-12-21,TOASO.IS,Tofaş,Otomotiv,İzle,79,292.0,290.75,-0.43,287.0,-1.71,,,,,,,open
-2026-12-22,PGSUS.IS,Pegasus,Ulaştırma,İzle,65,164.8,163.4,-0.85,,,,,,,,,open
+2026-12-22,PGSUS.IS,Pegasus,Ulaştırma,İzle,65,164.8,163.4,-0.85,164.0,-0.49,,,,,,,open
 2026-12-23,GARAN.IS,Garanti BBVA,Banka,İzle,65,139.9,138.3,-1.14,,,,,,,,,open
 2026-12-24,THYAO.IS,Türk Hava Yolları,Ulaştırma,İzle,79,339.5,333.5,-1.77,,,,,,,,,open
 2026-12-24,ASELS.IS,Aselsan,Savunma,İzle,79,364.75,365.0,0.07,,,,,,,,,open
@@ -739,3 +739,11 @@ date,symbol,name,sector,signal,score,entry_price,price_after_3d,return_after_3d,
 2026-12-28,ISCTR.IS,İş Bankası C,Banka,İzle,70,13.53,,,,,,,,,,,open
 2026-12-28,PGSUS.IS,Pegasus,Ulaştırma,İzle,74,162.5,,,,,,,,,,,open
 2026-12-28,TOASO.IS,Tofaş,Otomotiv,İzle,79,287.0,,,,,,,,,,,open
+2026-12-29,THYAO.IS,Türk Hava Yolları,Ulaştırma,İzle,79,337.25,,,,,,,,,,,open
+2026-12-29,ASELS.IS,Aselsan,Savunma,İzle,74,364.25,,,,,,,,,,,open
+2026-12-29,BIMAS.IS,Bim,Perakende,İzle,79,393.0,,,,,,,,,,,open
+2026-12-29,EREGL.IS,Ereğli Demir Çelik,Demir Çelik,İzle,66,31.22,,,,,,,,,,,open
+2026-12-29,GARAN.IS,Garanti BBVA,Banka,İzle,74,139.7,,,,,,,,,,,open
+2026-12-29,ISCTR.IS,İş Bankası C,Banka,İzle,65,13.6,,,,,,,,,,,open
+2026-12-29,PGSUS.IS,Pegasus,Ulaştırma,İzle,74,164.0,,,,,,,,,,,open
+2026-12-29,TOASO.IS,Tofaş,Otomotiv,İzle,79,286.5,,,,,,,,,,,open
